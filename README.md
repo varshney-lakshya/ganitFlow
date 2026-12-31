@@ -1,4 +1,4 @@
-# ganitFlow: Textbook-Grounded Open-Source AI to Verified STEM Visual Explainers
+﻿# ganitFlow: Textbook-Grounded Open-Source AI to Verified STEM Visual Explainers
 
 [![Live Website](https://img.shields.io/badge/Website-ganitflow.vercel.app-0284c7?logo=vercel&logoColor=white)](https://ganitflow.vercel.app/)
 [![Docs & Changelog](https://img.shields.io/badge/Docs-Release_History-34d399)](https://ganitflow.vercel.app/docs)
@@ -157,7 +157,7 @@ Full major/minor changelog and architecture reference live at [ganitflow.vercel.
 
 ---
 
-Developed and maintained by **Lakshya Varshney** ([Portfolio](https://lakshyavarshney.vercel.app/) • [GitHub](https://github.com/varshney-lakshya) • [Aakh](https://varshney-lakshya.github.io/Aakh/)).
+Developed and maintained by **Lakshya Varshney** ([Portfolio](https://lakshyavarshney.vercel.app/) • [GitHub](https://github.com/varshney-lakshya) • [Aakh](https://aakh.vercel.app)).
 
 ---
 
