@@ -161,12 +161,6 @@ Developed and maintained by **Lakshya Varshney** ([Portfolio](https://lakshyavar
 
 ---
 
-### Quick Share
-
-![Scan to open ganitFlow](QR.png)
-
----
-
 ## Quick Share (QR Code)
 
 - **Repository**: [https://github.com/varshney-lakshya/ganitFlow](https://github.com/varshney-lakshya/ganitFlow)
