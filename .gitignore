@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+lessons/
+temp/
+/media/
+.DS_Store
+Thumbs.db
+.ganitflow_version
+.ganitflow_req_hash
+webview_profile/

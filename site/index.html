@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ganitFlow — Textbook-Grounded AI to Verified Manim STEM Explainers</title>
+  <meta name="description" content="Open-source local-first desktop studio converting textbook topics, PDFs, and whiteboard photos into verified 90s+ Manim STEM explainer videos." />
+  <meta name="keywords" content="ganitFlow, Manim, STEM explainer video, textbook to video, local AI, Ollama, PyMuPDF, RapidOCR, SymPy, Hindi Marathi Tamil EdTech, Lakshya Varshney" />
+  <meta name="author" content="Lakshya Varshney" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#0a0a0c" />
+  <meta name="google-site-verification" content="MHP7gE_aG9A9wrTNT56cRw6GsJWalXNVZRjjjsFN3jY" />
+  <link rel="canonical" href="https://ganitflow.vercel.app/" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="ganitFlow" />
+  <meta property="og:url" content="https://ganitflow.vercel.app/" />
+  <meta property="og:title" content="ganitFlow — Verified Manim STEM Videos. Zero Hallucinated Math." />
+  <meta property="og:description" content="Open-source local-first studio converting textbook PDFs, whiteboard photos, and theorem prompts into verified multi-language Manim STEM explainers." />
+  <meta property="og:image" content="https://ganitflow.vercel.app/media/intro_card.png" />
+  <meta property="og:image:alt" content="ganitFlow — From Textbooks to Verified STEM Animations" />
+  <meta property="og:video" content="https://ganitflow.vercel.app/media/demo.mp4" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="ganitFlow — Verified Manim STEM Videos. Zero Hallucinated Math." />
+  <meta name="twitter:description" content="Open-source local-first studio converting textbook PDFs, whiteboard photos, and theorem prompts into verified multi-language Manim explainers." />
+  <meta name="twitter:image" content="https://ganitflow.vercel.app/media/intro_card.png" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="icon" href="favicon.ico" sizes="32x32" />
+  <link rel="apple-touch-icon" sizes="192x192" href="icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "ganitFlow",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Windows 10, Windows 11, Linux",
+        "softwareVersion": "1.2.1",
+        "license": "https://opensource.org/licenses/MIT",
+        "url": "https://ganitflow.vercel.app/",
+        "downloadUrl": "https://ganitflow.vercel.app/downloads/ganitFlow-Full-Studio.exe",
+        "screenshot": "https://ganitflow.vercel.app/media/intro_card.png",
+        "description": "Open-source local-first desktop studio converting textbook topics, PDFs, and whiteboard photos into verified 90s+ Manim STEM explainer videos in English, Hindi, Marathi, and Tamil.",
+        "author": {
+          "@type": "Person",
+          "name": "Lakshya Varshney",
+          "url": "https://lakshyavarshney.vercel.app/",
+          "sameAs": [
+            "https://github.com/varshney-lakshya",
+            "https://www.linkedin.com/in/varshney-lakshya/",
+            "https://orcid.org/0009-0004-7688-1091",
+            "https://lakshyavarshney.vercel.app/systems",
+            "https://varshney-lakshya.github.io/Aakh/"
+          ]
+        },
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      },
+      {
+        "@type": "VideoObject",
+        "name": "ganitFlow Studio Demo — Verified Manim STEM Explainers",
+        "description": "90-second walkthrough of ganitFlow converting prompts and images into verified multi-language Manim STEM animations.",
+        "thumbnailUrl": "https://ganitflow.vercel.app/media/intro_card.png",
+        "contentUrl": "https://ganitflow.vercel.app/media/demo.mp4",
+        "uploadDate": "2026-12-23T13:05:00+05:30",
+        "duration": "PT1M30S"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <div class="nav-top">
+        <a href="#" class="brand">
+          <img src="favicon.svg" alt="ganitFlow logo" width="30" height="30" class="brand-logo" />
+          <span class="brand-name">ganitFlow</span>
+        </a>
+        <button id="site-theme-btn" type="button" class="btn-ghost sm mobile-only-btn" aria-label="Toggle Theme">☾</button>
+      </div>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#editions">Downloads</a>
+        <a href="#specs">Specs</a>
+        <a href="/docs">Docs</a>
+        <a href="https://github.com/varshney-lakshya/ganitFlow" target="_blank" rel="noopener" class="nav-gh">
+          <svg class="gh-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span>GitHub ↗</span>
+        </a>
+        <button id="site-theme-btn-desk" type="button" class="btn-ghost sm desktop-only-btn" aria-label="Toggle Theme" title="Toggle Dark / Light Mode">☾</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="pill">MIT Open-Source · v1.2.1 · Windows &amp; Linux</div>
+          <h1>Verified Manim STEM Videos. Zero Hallucinated Math.</h1>
+          <p class="lead">
+            Drop a textbook PDF, whiteboard photo, or theorem prompt. ganitFlow grounds every formula,
+            verifies Manim scenes with SymPy/AST dry-runs, and renders 90s+ narrated explainers in
+            English, Hindi, Marathi, and Tamil.
+          </p>
+          <div class="cta-row">
+            <a href="#editions" class="btn-primary">Choose Your Edition</a>
+            <a href="https://github.com/varshney-lakshya/ganitFlow" target="_blank" rel="noopener" class="btn-secondary">
+              <svg class="gh-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              <span>View Source on GitHub</span>
+            </a>
+          </div>
+          <div class="metrics">
+            <div><strong>~90s / ~150s</strong><span>Structured STEM lessons</span></div>
+            <div><strong>4 Languages</strong><span>EN · HI · MR · TA voiceover</span></div>
+            <div><strong>-14 LUFS</strong><span>Broadcast-mastered audio</span></div>
+          </div>
+        </div>
+        <div class="hero-card">
+          <div class="code-bar">
+            <img src="favicon.svg" alt="" width="18" height="18" class="card-bar-icon" />
+            <strong>ganitFlow Studio Demo</strong>
+            <em>1:30 Walkthrough</em>
+          </div>
+          <video class="demo-video" controls preload="metadata" poster="media/intro_card.png">
+            <source src="media/demo.mp4" type="video/mp4" />
+          </video>
+          <pre><code>1. Ingest   PyMuPDF + RapidOCR grounding
+2. Plan     4–6 scene pedagogical JSON
+3. Verify   SymPy + AST + Manim dry-run
+4. Voice    Gemini TTS / Edge-TTS (-14 LUFS)
+5. Render   480p / 720p / 1080p MP4 + VTT</code></pre>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Architecture</span>
+          <h2>Built for Teachers, Creators &amp; Self-Learners</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>Pedagogical Depth (~90s+)</h3>
+            <p>Every Simple lesson builds real intuition across 4 scenes: hook, visual mechanism, worked numerical example, and recap—no shallow 30-second filler.</p>
+          </article>
+          <article class="card">
+            <h3>Silent One-Click Setup</h3>
+            <p>Native Edge WebView2 shell with zero-terminal silent dependency bootstrapping and in-dashboard GitHub auto-updates.</p>
+          </article>
+          <article class="card">
+            <h3>Light &amp; Dark Studio</h3>
+            <p>Switch between Dark and Light themes anytime, manage API keys in-app, or toggle Cloud-Only mode to skip local Ollama completely.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="editions" class="section alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">v1.2.1 Downloads</span>
+          <h2>One-Click Setup for Your Machine</h2>
+          <p class="sub">Start with the Recommended installer below—advanced editions, Linux archive, and SHA-256 checksums are tucked neatly inside the menu.</p>
+        </div>
+
+        <div class="os-tabs" role="tablist" aria-label="Choose Operating System">
+          <button type="button" class="os-tab active" data-os="windows" role="tab" aria-selected="true">Windows (10 / 11)</button>
+          <button type="button" class="os-tab" data-os="linux" role="tab" aria-selected="false">Linux (Ubuntu / Fedora / Arch)</button>
+        </div>
+
+        <div id="os-panel-windows" class="os-panel">
+          <article class="edition-card featured primary-download">
+            <div>
+              <span class="tag">Recommended · Windows</span>
+              <h3>ganitFlow Full Studio (v1.2.1)</h3>
+              <p class="stack">Hybrid Cloud + Local Ollama · Native Edge WebView2 Desktop</p>
+              <p>Best balance of math accuracy and zero-terminal setup: uses Hugging Face Qwen-32B online with automatic local Ollama 3B offline fallback, plus Gemini TTS and free Edge-TTS.</p>
+            </div>
+            <div class="primary-actions">
+              <a href="downloads/ganitFlow-Full-Studio.exe" download="ganitFlow-Full-Studio.exe" class="btn-primary">Download Full Studio (.exe)</a>
+              <span class="micro-note">Author: Lakshya Varshney · v1.2.1.0 · Auto-updates in-app</span>
+            </div>
+          </article>
+
+          <details class="more-menu">
+            <summary>More Windows Editions, Uninstaller &amp; SHA-256 Verification</summary>
+            <div class="grid-3 menu-grid">
+              <article class="edition-card">
+                <span class="tag">Air-Gapped</span>
+                <h3>100% Offline Edition</h3>
+                <p class="stack">Ollama + MS Edge Only</p>
+                <p>Zero cloud API keys required. Ideal for privacy-first labs, classrooms, and offline study setups.</p>
+                <a href="downloads/ganitFlow-Offline-Only.exe" download="ganitFlow-Offline-Only.exe" class="btn-secondary full">Offline Edition (.exe)</a>
+              </article>
+
+              <article class="edition-card">
+                <span class="tag">Zero GPU</span>
+                <h3>Cloud Lite</h3>
+                <p class="stack">HF + Gemini API Only</p>
+                <p>Skips local Ollama completely—no 2 GB model download and no GPU/VRAM needed. Runs on any thin laptop.</p>
+                <a href="downloads/ganitFlow-Cloud-Lite.exe" download="ganitFlow-Cloud-Lite.exe" class="btn-secondary full">Cloud Lite (.exe)</a>
+              </article>
+
+              <article class="edition-card">
+                <span class="tag">Maintenance &amp; Trust</span>
+                <h3>Uninstaller &amp; Checksums</h3>
+                <p class="stack">Clean Removal · SHA-256</p>
+                <p>Remove all runtime files cleanly or verify your installer hash against the official manifest.</p>
+                <div class="stack-btns">
+                  <a href="downloads/ganitFlow-Uninstall.exe" download="ganitFlow-Uninstall.exe" class="btn-secondary full">Uninstaller (.exe)</a>
+                  <a href="downloads/SHA256SUMS.txt" target="_blank" rel="noopener" class="btn-ghost full">View SHA256SUMS.txt</a>
+                </div>
+              </article>
+            </div>
+          </details>
+        </div>
+
+        <div id="os-panel-linux" class="os-panel hidden">
+          <article class="edition-card featured primary-download">
+            <div>
+              <span class="tag">Recommended · Linux</span>
+              <h3>ganitFlow Linux Installer (v1.2.1)</h3>
+              <p class="stack">Cross-Distro Bash + uv + Desktop Launcher + SHA-256 Verified</p>
+              <p>Installs into <code>~/.local/share/ganitFlow</code> with an interactive menu (Full Studio, 100% Offline, Cloud Lite, or Uninstall) and adds a desktop launcher.</p>
+              <pre class="cli-snippet"><code>curl -fsSL https://ganitflow.vercel.app/downloads/ganitFlow-linux.sh -o ganitFlow-linux.sh &amp;&amp; bash ganitFlow-linux.sh</code></pre>
+            </div>
+            <div class="primary-actions">
+              <a href="downloads/ganitFlow-linux.sh" download="ganitFlow-linux.sh" class="btn-primary">Download ganitFlow-linux.sh</a>
+              <span class="micro-note">Supports Ubuntu, Fedora, Arch · Non-interactive flags: --full / --offline / --cloud</span>
+            </div>
+          </article>
+
+          <details class="more-menu">
+            <summary>Linux Archive (.tar.gz), Source &amp; SHA-256 Checksums</summary>
+            <div class="grid-3 menu-grid">
+              <article class="edition-card">
+                <span class="tag">Bundle</span>
+                <h3>Linux Tarball (.tar.gz)</h3>
+                <p class="stack">Installer + SVG App Icon</p>
+                <p>Packaged archive for offline transfer or GitHub Release attestation verification.</p>
+                <a href="downloads/ganitFlow-linux-v1.2.1.tar.gz" download="ganitFlow-linux-v1.2.1.tar.gz" class="btn-secondary full">Download .tar.gz</a>
+              </article>
+
+              <article class="edition-card">
+                <span class="tag">Authenticity</span>
+                <h3>SHA-256 Checksums</h3>
+                <p class="stack">sha256sum -c SHA256SUMS.txt</p>
+                <p>Verify every Windows and Linux release artifact before running.</p>
+                <a href="downloads/SHA256SUMS.txt" target="_blank" rel="noopener" class="btn-secondary full">View SHA256SUMS.txt</a>
+              </article>
+
+              <article class="edition-card">
+                <span class="tag">Developers</span>
+                <h3>Fork &amp; Customize</h3>
+                <p class="stack">MIT Open-Source Repo</p>
+                <p>Clone the Python + FastAPI + Manim source and wire custom templates or endpoints.</p>
+                <a href="https://github.com/varshney-lakshya/ganitFlow" target="_blank" rel="noopener" class="btn-secondary full">Fork on GitHub →</a>
+              </article>
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section id="specs" class="section">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">System Requirements &amp; Setup Specs</span>
+          <h2>v1.2.1 Runtime Footprint &amp; Hardware Matrix</h2>
+          <p class="sub">Zero-bloat self-bootstrapping into <code>%LOCALAPPDATA%\ganitFlow</code> (Windows) or <code>~/.local/share/ganitFlow</code> (Linux).</p>
+        </div>
+        <details class="more-menu" open>
+          <summary>View Hardware Requirements &amp; First-Run Details</summary>
+          <div class="specs-grid" style="margin-top:1rem">
+            <div class="spec-box">
+              <h4>Operating System</h4>
+              <p><strong>Windows 10 / 11 · Linux</strong></p>
+              <span>WebView2 on Windows · App-mode Chrome/Chromium on Linux</span>
+            </div>
+            <div class="spec-box">
+              <h4>Disk Space</h4>
+              <p><strong>1.8 GB (Cloud Lite) · 4.5 GB (Full / Offline)</strong></p>
+              <span>Includes Python 3.13, Manim, FFmpeg &amp; Qwen-3B</span>
+            </div>
+            <div class="spec-box">
+              <h4>Memory &amp; Compute</h4>
+              <p><strong>8 GB RAM Min · 16 GB Recommended</strong></p>
+              <span>NVIDIA GPU optional (CUDA speeds local Ollama)</span>
+            </div>
+            <div class="spec-box">
+              <h4>Verification &amp; Docs</h4>
+              <p><strong>v1.2.1 · SHA-256 Verified</strong></p>
+              <span><a href="/docs" style="color:var(--blue)">Read Changelog &amp; Architecture Docs →</a></span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>ganitFlow · Built by <a href="https://lakshyavarshney.vercel.app/" target="_blank" rel="noopener">Lakshya Varshney</a> · <a href="https://lakshyavarshney.vercel.app/systems" target="_blank" rel="noopener">Systems Portfolio</a> · <a href="https://varshney-lakshya.github.io/Aakh/" target="_blank" rel="noopener">Aakh</a></span>
+      <span>MIT License · <a href="/docs">Docs &amp; Changelog</a> · <a href="https://github.com/varshney-lakshya/ganitFlow" target="_blank" rel="noopener" class="nav-gh"><svg class="gh-icon" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg> GitHub</a> · <a href="https://github.com/varshney-lakshya/ganitFlow/releases" target="_blank" rel="noopener">Releases</a></span>
+    </div>
+  </footer>
+
+  <button id="scroll-top-btn" type="button" class="scroll-top-btn" aria-label="Scroll to top" title="Back to top">↑</button>
+
+  <script>
+    const stBtn = document.getElementById("scroll-top-btn");
+    let stIdleTimer = null;
+    const triggerJump = () => {
+      if (!stBtn.classList.contains("visible")) return;
+      stBtn.classList.remove("jump");
+      void stBtn.offsetWidth;
+      stBtn.classList.add("jump");
+    };
+    const resetIdleJump = () => {
+      clearInterval(stIdleTimer);
+      stIdleTimer = setInterval(triggerJump, 2000);
+    };
+    const updateScrollBtn = () => {
+      const show = window.scrollY > 220;
+      stBtn.classList.toggle("visible", show);
+      if (!show) stBtn.classList.remove("jump");
+      resetIdleJump();
+    };
+    stBtn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+    ["scroll", "pointermove", "keydown", "touchstart"].forEach((ev) => window.addEventListener(ev, updateScrollBtn, { passive: true }));
+    updateScrollBtn();
+
+    const btnMob = document.getElementById("site-theme-btn");
+    const btnDesk = document.getElementById("site-theme-btn-desk");
+    const apply = (t) => {
+      document.documentElement.setAttribute("data-theme", t);
+      localStorage.setItem("gf_site_theme", t);
+      const icon = t === "light" ? "☾" : "☀";
+      if (btnMob) btnMob.textContent = icon;
+      if (btnDesk) btnDesk.textContent = icon;
+    };
+    apply(localStorage.getItem("gf_site_theme") || "dark");
+    const toggle = () => apply(document.documentElement.getAttribute("data-theme") === "light" ? "dark" : "light");
+    if (btnMob) btnMob.onclick = toggle;
+    if (btnDesk) btnDesk.onclick = toggle;
+
+    document.querySelectorAll(".os-tab").forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const os = tab.getAttribute("data-os");
+        document.querySelectorAll(".os-tab").forEach((t) => {
+          const active = t === tab;
+          t.classList.toggle("active", active);
+          t.setAttribute("aria-selected", active ? "true" : "false");
+        });
+        document.getElementById("os-panel-windows").classList.toggle("hidden", os !== "windows");
+        document.getElementById("os-panel-linux").classList.toggle("hidden", os !== "linux");
+      });
+    });
+  </script>
+</body>
+</html>
