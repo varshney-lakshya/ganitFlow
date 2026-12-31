@@ -151,7 +151,7 @@ Open `http://127.0.0.1:8000`. Note that LaTeX equation rendering (`MathTex`) req
 Full major/minor changelog and architecture reference live at [ganitflow.vercel.app/docs](https://ganitflow.vercel.app/docs):
 
 - **v1.2.1:** Cross-distro Linux installer (`ganitFlow-linux.sh`, `.tar.gz`), `SHA256SUMS.txt` + GitHub Actions build attestation, Windows PE `AssemblyInfo` metadata (`1.2.1.0`), and procedural menus on both the website and Studio UI.
-- **v1.2.0:** 3 Windows editions (`Full Studio`, `100% Offline`, `Cloud Lite`) + uninstaller, `ganitflow.vercel.app` showcase, 90s/150s lesson depth, in-app Light/Dark theme & auto-update, taskbar icon/AppUserModelID fixes.
+- **v1.2.1:** 3 Windows editions (`Full Studio`, `100% Offline`, `Cloud Lite`) + uninstaller, `ganitflow.vercel.app` showcase, 90s/150s lesson depth, in-app Light/Dark theme & auto-update, taskbar icon/AppUserModelID fixes.
 - **v1.1.0:** Modernized Studio UI (Theater Mode, stage progress, Hold-to-Delete, MP4/VTT/SRT export), 11 composable 2D/3D Manim primitives, GTX regional translation parity (`HI`/`MR`/`TA`), zero-flash Windows execution.
 - **v1.0.0:** Initial local-first engine (`PyMuPDF` + `RapidOCR`, Ollama `qwen2.5-coder:3b`, AST + Manim dry-run repair, `-14 LUFS` 4-language TTS, offline PWA + C# WebView2 launcher).
 
